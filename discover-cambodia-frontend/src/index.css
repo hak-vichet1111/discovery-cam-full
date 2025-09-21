@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    /* @apply bg-cambodia-light text-gray-900 font-sans; */
+    background-color: #f8f9fa;
+    color: #343a40;
+    font-family: 'Inter', sans-serif;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    /* @apply font-display font-semibold; */
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    /* @apply bg-cambodia-red text-white px-6 py-3 rounded-lg font-semibold hover:bg-primary-600 transition-all duration-300 shadow-cambodia hover:shadow-cambodia-lg transform hover:-translate-y-0.5; */
+    background-color: #c8102e;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-secondary {
+    /* @apply bg-cambodia-blue text-white px-6 py-3 rounded-lg font-semibold hover:bg-secondary-600 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5; */
+    background-color: #003da5;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-outline {
+
+    border: 2px solid #c8102e;
+    color: #c8102e;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+  
+  .card {
+    /* @apply bg-white rounded-xl shadow-lg p-6 border border-gray-200 hover:shadow-xl transition-all duration-300; */
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 12px;
+    transition: all 0.3s ease;
+  }
+  
+  .card-hover {
+    /* @apply card hover:shadow-cambodia-lg hover:-translate-y-1 cursor-pointer; */
+    box-shadow: 0 4px 20px rgba(200, 16, 46, 0.15);
+    transform: translateY(-1px);
+    cursor: pointer;
+  }
+  
+  .gradient-bg {
+    /* @apply bg-gradient-to-br from-cambodia-red/5 via-cambodia-blue/5 to-cambodia-gold/5; */
+    background: linear-gradient(to bottom, rgba(200, 16, 46, 0.05), rgba(0, 61, 165, 0.05), rgba(255, 215, 0, 0.05));
+  }
+  
+  .text-gradient {
+    /* @apply bg-gradient-to-r from-cambodia-red to-cambodia-blue bg-clip-text text-transparent; */
+    background: linear-gradient(to right, #c8102e, #003da5);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  
+  .section-padding {
+    /* @apply py-16 px-4 sm:px-6 lg:px-8; */
+    padding: 16px 4px 16px 4px;
+    padding-right: 6px;
+    padding-left: 6px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+  
+  .container-max {
+    /* @apply max-w-7xl mx-auto; */
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+  
+  .animate-fade-in {
+    /* @apply animate-fade-in; */
+    animation: fadeIn 0.5s ease-in-out;
+  }
+  
+  .animate-slide-up {
+    /* @apply animate-slide-up; */
+    animation: slideUp 0.5s ease-out;
+  }
+}
